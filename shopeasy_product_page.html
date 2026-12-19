@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEasy - Product Page</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 12px;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f6fa;
+      color: #222;
+    }
+    .page {
+      max-width: 900px;
+      min-height: 310px;
+      margin: 0 auto;
+      padding: 10px;
+      border: 2px solid #777;
+      background: #f7f8fc;
+    }
+    header {
+      padding: 10px;
+      background: #222;
+      color: white;
+      text-align: center;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .product-card {
+      width: 270px;
+      margin: 14px auto 0;
+      padding: 8px;
+      background: white;
+      border: 1px solid #e5e5e5;
+      border-radius: 5px;
+      box-shadow: 0 1px 5px rgba(0,0,0,.08);
+    }
+    .product-image {
+      height: 135px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #eee;
+    }
+    .product-image svg { width: 100%; height: 100%; }
+    h2 {
+      margin: 7px 0 4px;
+      font-size: 13px;
+    }
+    .description {
+      margin: 0 0 6px;
+      color: #777;
+      font-size: 10px;
+      line-height: 1.4;
+    }
+    .price {
+      margin: 0 0 8px;
+      color: #087a52;
+      font-size: 12px;
+      font-weight: bold;
+    }
+    .old-price {
+      margin-left: 6px;
+      color: #999;
+      font-size: 10px;
+      font-weight: normal;
+      text-decoration: line-through;
+    }
+    button {
+      width: 100%;
+      padding: 7px;
+      border: 0;
+      border-radius: 2px;
+      background: #0875cf;
+      color: white;
+      font-size: 11px;
+      cursor: pointer;
+    }
+    button:hover { background: #0563b2; }
+    @media (max-width: 360px) {
+      .product-card { width: 100%; }
+      .page { padding: 7px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>ShopEasy</header>
+
+    <section class="product-card">
+      <div class="product-image" aria-label="Green classic cotton T-shirt">
+        <svg viewBox="0 0 260 150" role="img" aria-label="Green T-shirt illustration">
+          <path d="M82 8 L105 2 L155 2 L178 8 L225 28 L203 69 L181 59 L181 148 L79 148 L79 59 L57 69 L35 28 Z" fill="#078253" />
+          <path d="M105 3 Q130 29 155 3" fill="none" stroke="#066b45" stroke-width="4" />
+        </svg>
+      </div>
+      <h2>Classic Cotton T-Shirt</h2>
+      <p class="description">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+      <p class="price">₹799 <span class="old-price">₹1,499</span></p>
+      <button type="button" onclick="alert('Added to cart!')">Add to Cart</button>
+    </section>
+  </main>
+</body>
+</html>
