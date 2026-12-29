@@ -19,9 +19,9 @@
 
 		.container {
 			width: min(100%, 1000px);
-			display: grid;
-			grid-template-columns: 0.9fr 1.5fr 0.9fr;
+			display: flex;
 			align-items: center;
+			justify-content: center;
 			gap: clamp(12px, 3vw, 24px);
 			padding: clamp(12px, 3vw, 28px);
 			border: 2px solid #cbd5e1;
@@ -29,7 +29,7 @@
 		}
 
 		.box {
-			width: 100%;
+			flex: 0.9 1 0;
 			min-width: 0;
 			aspect-ratio: 1;
 			display: grid;
@@ -42,20 +42,22 @@
 		}
 
 		.box--middle {
+			flex: 1.5 1 0;
 			background: #91b4ff;
 			color: #000000;
 		}
 
 		@media (max-width: 640px) {
 			.container {
-				grid-template-columns: 1fr;
+				flex-direction: column;
 				gap: 16px;
 			}
 
 			.box,
 			.box--middle {
 				width: 100%;
-				aspect-ratio: auto;
+				flex: none;
+				aspect-ratio: 1;
 				min-height: clamp(150px, 40vw, 220px);
 			}
 
