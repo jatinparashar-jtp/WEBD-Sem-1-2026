@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Responsive Boxes</title>
+	<style>
+		* { box-sizing: border-box; }
+
+		body {
+			margin: 0;
+			min-height: 100vh;
+			display: grid;
+			place-items: center;
+			padding: clamp(12px, 3vw, 24px);
+			font-family: Arial, sans-serif;
+			background: #f1f5f9;
+		}
+
+		.container {
+			width: min(100%, 1000px);
+			display: grid;
+			grid-template-columns: 0.9fr 1.5fr 0.9fr;
+			align-items: center;
+			gap: clamp(12px, 3vw, 24px);
+			padding: clamp(12px, 3vw, 28px);
+			border: 2px solid #cbd5e1;
+			background: #ffffff;
+		}
+
+		.box {
+			width: 100%;
+			min-width: 0;
+			aspect-ratio: 1;
+			display: grid;
+			place-items: center;
+			padding: clamp(12px, 3vw, 24px);
+			border: 2px solid #cbd5e1;
+			background: #fff;
+			color: #000000;
+			text-align: center;
+		}
+
+		.box--middle {
+			background: #91b4ff;
+			color: #000000;
+		}
+
+		@media (max-width: 640px) {
+			.container {
+				grid-template-columns: 1fr;
+				gap: 16px;
+			}
+
+			.box,
+			.box--middle {
+				width: 100%;
+				aspect-ratio: auto;
+				min-height: clamp(150px, 40vw, 220px);
+			}
+
+			.box--middle {
+				min-height: clamp(190px, 50vw, 260px);
+			}
+		}
+	</style>
+</head>
+<body>
+	<main class="container" aria-label="Three responsive boxes">
+		<section class="box">
+			<h2>Basic</h2>
+			<p>Rs.0</p>
+			<p>1 project</p>
+		</section>
+		<section class="box box--middle">
+			<h2>Pro</h2>
+			<p>Rs.499</p>
+			<p>10 Project</p>
+			<p>Email Support</p>
+		</section>
+		<section class="box">
+			<h2>Team</h2>
+			<p>Rs.99</p>
+			<p>Unlimited</p>
+		</section>
+	</main>
+</body>
+</html>
